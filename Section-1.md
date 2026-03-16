@@ -1,6 +1,8 @@
 1: Ethical Business Plan (minimum 1500 words FOR section C + words for section A&B)
 Business plans do not typically address potential ethical issues for the company. You are going to create an "Ethical Business Plan" which does address ethical issues (see section 1.C). (you must keep these section/sub-section names exactly to facilitate peer reviewing).
 1.A. Company Name of Fictitious Company (make it a name you would like --treat this like a real startup). Remember this must be a tech company.
+## Whos Home
+
 1.B. Long-Term Vision Statement - write in full paragraphs not bullets a statement that addresses each of the questions below.
 
     1.B.1 Goals: what are the goals?
