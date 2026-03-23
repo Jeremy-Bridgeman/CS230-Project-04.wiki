@@ -52,8 +52,6 @@ As we grow, we use these three questions as our moral and operational compass:
 
 1.C. Strategy with Ethical Impacts AND Ethical Safeguards: for the next 3 to 5 years you will create a list of OKRs w/ metrics, Experiments, Ethical impacts/issues and Ethical Safeguards. You should have a minimum of 3 OKRs . The documentation for EACH OKR is 500 words minimum (total for 3 OKRs is 1500 words minimum)
 
-## 1: ONE Objective and Key Result
-
 ### Objective
 
 Ensure that WhosHome maintains a verifiably secure, privacy-preserving system architecture that prevents the storage or leakage of sensitive user data.
