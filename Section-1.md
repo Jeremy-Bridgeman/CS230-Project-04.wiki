@@ -52,28 +52,49 @@ As we grow, we use these three questions as our moral and operational compass:
 
 1.C. Strategy with Ethical Impacts AND Ethical Safeguards: for the next 3 to 5 years you will create a list of OKRs w/ metrics, Experiments, Ethical impacts/issues and Ethical Safeguards. You should have a minimum of 3 OKRs . The documentation for EACH OKR is 500 words minimum (total for 3 OKRs is 1500 words minimum)
 
-1: ONE Objective and Key Result
-Objective:
+## 1: ONE Objective and Key Result
+
+### Objective
+
 Ensure that WhosHome maintains a verifiably secure, privacy-preserving system architecture that prevents the storage or leakage of sensitive user data.
-Key Result:
+
+### Key Result
+
 WhosHome will conduct a comprehensive quarterly audit, supported by Software Bills of Materials (SBOMs), to verify that no system components collect, store, or transmit logs related to user location or activity. The goal is to achieve 100% compliance across all software components and dependencies.
+
 This OKR involves several stakeholders. The primary stakeholders are users, particularly young adults and renters (ages 18–35) who value both convenience and privacy. These users may come from diverse socioeconomic backgrounds and rely on shared living environments. Secondary stakeholders include the WhosHome development team, third-party software vendors whose components are included in the SBOM, and regulatory bodies concerned with data protection and cybersecurity standards.
+
 The SBOM plays a critical role by documenting every software component used in the system, including third-party libraries. This ensures that hidden or indirect data collection mechanisms cannot be introduced without detection. The quarterly audits will analyze these SBOMs alongside system behavior to confirm compliance. The relationship between stakeholders is centered on trust: users rely on the company to protect their data, while the company relies on transparent supply chains and audits to maintain that trust and meet regulatory expectations.
 
-2: Metric(s) with Experimentation
+---
+
+## 2: Metric(s) with Experimentation
+
 To evaluate the success of this OKR, the following metrics and experiments will be used:
-Metric 1: Audit Compliance Rate
+
+### Metric 1: Audit Compliance Rate
+
 Defined as the percentage of software components verified to be free of location or activity logging.
-Experiment:
+
+**Experiment:**  
 Each quarter, a full system audit will be conducted using automated tools and manual review. The SBOM will be analyzed to identify all components. Each component will be tested for data collection behavior through static code analysis and runtime monitoring. Compliance is achieved if 100% of components show no evidence of logging sensitive data.
 
-Metric 2: SBOM Coverage Completeness
+---
+
+### Metric 2: SBOM Coverage Completeness
+
 Defined as the percentage of software components fully documented in the SBOM.
-Experiment:
+
+**Experiment:**  
 An internal verification process will compare deployed software against the SBOM. Any undocumented component will be flagged. The target is 100% SBOM completeness. Random sampling audits will also be conducted to ensure no hidden dependencies exist.
 
-Metric 3: User Trust Score (Privacy Confidence)
+---
+
+### Metric 3: User Trust Score (Privacy Confidence)
+
 Measured through a user survey question:
-“On a scale of 1–10, how confident are you that WhosHome does not track or store your location or activity data?”
-Experiment:
+
+> “On a scale of 1–10, how confident are you that WhosHome does not track or store your location or activity data?”
+
+**Experiment:**  
 A study of 300 users across target demographics will be conducted every six months. Users will be informed about the audit process and SBOM transparency features. A score of 8 or higher will indicate strong trust. The goal is for at least 85% of users to report high confidence.
