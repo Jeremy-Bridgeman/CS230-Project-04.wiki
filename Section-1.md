@@ -96,3 +96,88 @@ Measured through a user survey question:
 
 **Experiment:**  
 A study of 300 users across target demographics will be conducted every six months. Users will be informed about the audit process and SBOM transparency features. A score of 8 or higher will indicate strong trust. The goal is for at least 85% of users to report high confidence.
+
+## 3: Ethical Impact(s) / Issue(s)
+
+A key ethical issue related to this OKR is the potential failure of audits or SBOM processes to detect hidden data collection, especially within third-party software components. Even with strong intentions, supply chain vulnerabilities can introduce unethical data practices.
+
+This concern is supported by real-world cases involving software supply chain attacks and hidden data collection. As noted in discussions of software transparency, incomplete knowledge of dependencies can lead to unintended privacy violations [1]. A relevant example of unintended data exposure is the Equifax data breach, where a failure to properly manage and update a third-party software component resulted in the exposure of sensitive personal information of millions of users, demonstrating the risks associated with insufficient software supply chain transparency [2].
+
+### Scenario
+
+A third-party library included in the system contains hidden telemetry features that log user behavior. If this component is not properly documented in the SBOM or not thoroughly audited, user data could be collected without consent, violating WhosHome’s core principles.
+
+---
+
+### Expected Ethical Impact Risk Table
+
+| Stakeholder             | Financial Risk | Privacy Risk | Conflicting Interest | Violation of Rights |
+|------------------------|---------------|--------------|----------------------|---------------------|
+| Users                  | Low           | High         | Mid                  | High                |
+| Company                | High          | Mid          | High                 | Mid                 |
+| Third-Party Vendors    | Mid           | Low          | High                 | Low                 |
+| Government/Regulators  | Low           | Mid          | Low                  | Low                 |
+
+---
+
+### Analysis of Ethical Impact Risk
+
+**Users:**  
+Privacy risk is high because any failure in the system could expose sensitive behavioral patterns. Violation of rights is also high if users are unknowingly tracked. Financial risk is low, but trust damage could indirectly affect users’ well-being.
+
+**Company:**  
+Financial risk is high due to potential reputational damage and legal consequences. Conflict of interest is high because the company may face pressure to adopt convenient third-party tools that are not fully transparent.
+
+**Third-Party Vendors:**  
+Conflict of interest is high because vendors may prioritize functionality or analytics over strict privacy requirements. Their financial risk is moderate if they lose contracts due to non-compliance.
+
+**Government / Regulators:**  
+Privacy risk is moderate as they are responsible for enforcing standards. Other risks are low due to their oversight role.
+
+---
+
+## 4: Ethical Safeguards
+
+To address these risks, WhosHome will implement several safeguards:
+
+### 1. Mandatory SBOM Verification and Transparency
+
+All software components must be included in a continuously updated SBOM. The SBOM will be reviewed quarterly and made partially accessible to users for transparency.
+
+- **Who is involved:** cybersecurity experts, software engineers, and external auditors  
+- **Implementation:** automated SBOM generation tools integrated into the development pipeline  
+- **Measurement:** percentage of components accurately documented and verified  
+
+---
+
+### 2. Independent Third-Party Audits
+
+External cybersecurity firms will conduct independent audits to validate internal findings.
+
+- **Who is involved:** third-party security auditors and compliance experts  
+- **Implementation:** scheduled quarterly audits with publicly summarized results  
+- **Measurement:** audit pass/fail rates and number of detected issues  
+
+---
+
+### 3. Zero-Logging Architecture Enforcement
+
+The system will be designed so that logging of sensitive data is technically impossible rather than simply prohibited.
+
+- **Who is involved:** system architects and privacy engineers  
+- **Implementation:** enforce strict data schemas and prohibit storage endpoints for sensitive data  
+- **Measurement:** runtime monitoring to confirm absence of log generation  
+
+---
+
+### 4. Vendor Compliance Requirements
+
+All third-party vendors must meet strict privacy and transparency standards before inclusion.
+
+- **Who is involved:** legal teams and procurement specialists  
+- **Implementation:** contractual requirements and pre-integration security reviews  
+- **Measurement:** number of compliant vs rejected components  
+
+---
+
+Research shows that transparency mechanisms such as SBOMs significantly improve software security and accountability [3].
