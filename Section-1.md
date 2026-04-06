@@ -182,8 +182,8 @@ All third-party vendors must meet strict privacy and transparency standards befo
 
 Research shows that transparency mechanisms such as SBOMs significantly improve software security and accountability [3].
 
-## 1C.2
+## 1.C.2
 
-## 1C.3
+## 1.C.3
 
-## 1C.4
+## 1.C.4
