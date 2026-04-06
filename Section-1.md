@@ -66,7 +66,7 @@ The SBOM plays a critical role by documenting every software component used in t
 
 ---
 
-## 1C.1: Metric(s) with Experimentation
+## 1.C.1: Metric(s) with Experimentation
 
 To evaluate the success of this OKR, the following metrics and experiments will be used:
 
