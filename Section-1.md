@@ -65,9 +65,8 @@ This OKR involves several stakeholders. The primary stakeholders are users, part
 The SBOM plays a critical role by documenting every software component used in the system, including third-party libraries. This ensures that hidden or indirect data collection mechanisms cannot be introduced without detection. The quarterly audits will analyze these SBOMs alongside system behavior to confirm compliance. The relationship between stakeholders is centered on trust: users rely on the company to protect their data, while the company relies on transparent supply chains and audits to maintain that trust and meet regulatory expectations.
 
 ---
-## 1C.1
 
-## 2: Metric(s) with Experimentation
+## 1C.1: Metric(s) with Experimentation
 
 To evaluate the success of this OKR, the following metrics and experiments will be used:
 
@@ -182,3 +181,9 @@ All third-party vendors must meet strict privacy and transparency standards befo
 ---
 
 Research shows that transparency mechanisms such as SBOMs significantly improve software security and accountability [3].
+
+## 1C.2
+
+## 1C.3
+
+## 1C.4
