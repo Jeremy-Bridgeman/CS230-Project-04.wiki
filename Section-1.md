@@ -183,15 +183,13 @@ All third-party vendors must meet strict privacy and transparency standards befo
 Research shows that transparency mechanisms such as SBOMs significantly improve software security and accountability [3].
 
 ## 1.C.2
-0: Company Summary: 
+************0: Company Summary: ************
 WhosHome is a system that enables people to share living spaces and locations for specific purposes. Data collection is limited because people need privacy to live comfortably. The system allows users to view others' locations related to household improvements and property ownership. Key stakeholders include roommates, families, businesses, and people who share a space and need a safe system. The system collects the necessary data, including the house location, the status of each person in the house, or another location, and tracks the people who are part of the system. In addition, the data is stored in an encrypted cloud, as it is personal information. The computation occurs on the device, and the ethical focus is on privacy.
-
-1:ONE Objective and Key Result:
+`************1:ONE Objective and Key Result:************`
 OKR: Maria M. - Data is distributed with consent, and the company must inform users about which data is shared and which data remains private. Companies may not sell or misuse users’ personal data.
 
-Main stakeholders include roommates, families, businesses, and users who share a space. WhosHome ensures that the system works appropriately, correctly, and follows privacy laws. Demographics include young adults to adults, between the ages of 19 and up. Income includes middle-class users and low-income families that qualify to a certain extent. Stakeholders are affected because some people may not understand our system enough, which can cause people to feel unsafe about sharing their location. The company is also affected because it must protect data at all times. Government regulators include privacy laws that protect user information. The company must be responsible and patient, ensuring that questions are answered. The relationships between stakeholders include users depending on the company for safety and privacy, while the company follows government regulations.
-
-2: Metric(s) with Experimentation.
+Main stakeholders include roommates, families, businesses, and users who share a space. WhosHome ensures that the system works appropriately, correctly, and follows privacy laws. Demographics include young adults to adults, between the ages of 19 and up. Income includes middle-class users and low-income families that qualify to a certain extent. Stakeholders are affected because some people may not understand our system enough, which can cause people to feel unsafe about sharing their location. The company is also affected because it must protect data at all times. Government regulators include privacy laws that protect user information. The company must be responsible and patient, ensuring that questions are answered. The relationships between stakeholders include users depending on the company for safety and privacy, while the company follows government regulations. 
+**********2: Metric(s) with Experimentation.**********
 Metric 1: 85% of users who say “Yes” and are part of WhosHome will understand the privacy concerns. 
 Measured: Survey, questions, and yes or no responses!
 
@@ -209,31 +207,24 @@ Metric 2: 95% of users who correctly give informed consent will have to read and
 Experiment 2: To test this, I will ask every customer to take a quiz or survey on information that involves permission.
 Participants: 30 users who will read the quiz, surveys carefully, and understand the information!
 -Success will be defined as 95% or higher; meanwhile, incidents should be as close to 0% as possible.
-
-3: Ethical Impact(s)/Issue(s). 
+************3: Ethical Impact(s)/Issue(s). ************
 After reflecting on my group's company, I noticed that people are afraid of their information being used by others without their consent, misused for personal benefit, or in ways that violate their privacy. A real-world issue related to this was the Cambridge Analytica scandal [1], which was inappropriate as Facebook users' personal data was taken without consent. For example, personal information was unlawfully taken without consent. The unauthorized data was used to inform them about politics and influence their decisions based on emotions. Therefore, this relates to WhosHome as users may believe that their information will be stolen or used inappropriately without their consent. For example, if a user shared their information with us and we mistakenly used it without their consent, that would be unethical and damaging to trust. This leads to them feeling unsafe because they may have agreed to it accidentally. Another important protection is the California Consumer Privacy Act [2], as it protects users’ data in a strong manner to prevent illegal issues. 
 
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-9c4ae275-7fff-bf97-e7e4-fabe40b10813"><br /><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-a34191a0-7fff-1d3c-e7fe-4af0a2bd82c7"><div dir="ltr" style="margin-left:0pt;" align="left">
 Stakeholder | Financial | Privacy | Conflicting Interest | Violation of Rights
 -- | -- | -- | -- | --
 Users | low | high | mid | high
 Company | high | low | mid | low
 Government | low | low | mid | low
-Users:
-This part of the table explains important information, including how financial risk is low because users will not lose money, privacy is high because their data may be exposed, conflicting interest is mid because they are protected safely, and it allows the company to take action, violation of rights is high because they can be put at risk for exposure.  
-Company: 
-This part of the table explains the company, which includes how financial risk is high because the company can lose money, privacy risk is low because the company will not be exposed, conflicting interest is mid because it is protected, and violation of rights is low as it cannot be publicly shared. 
-Government:
-This part of the table explains the government, which includes financial risk, is low because the government is powerful, privacy risk is low because it cannot be exposed, conflicting interest is mid because it is protected, and violation of rights is low because it is a serious issue to expose information. 
 
+</div><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Times,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Users:</span></p><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Times,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">This part of the table explains important information, including how financial risk is low because users will not lose money, privacy is high because their data may be exposed, conflicting interest is mid because they are protected safely, and it allows the company to take action, violation of rights is high because they can be put at risk for exposure.&nbsp;&nbsp;</span></p><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Times,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Company:&nbsp;</span></p><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Times,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">This part of the table explains the company, which includes how financial risk is high because the company can lose money, privacy risk is low because the company will not be exposed, conflicting interest is mid because it is protected, and violation of rights is low as it cannot be publicly shared.&nbsp;</span></p><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Times,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Government:</span></p><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Times,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">This part of the table explains the government, which includes financial risk, is low because the government is powerful, privacy risk is low because it cannot be exposed, conflicting interest is mid because it is protected, and violation of rights is low because it is a serious issue to expose information. </span></p></b><br class="Apple-interchange-newline">
 4: Ethical Safeguards:
 This company will implement safe, secure benefits that help users feel confident as they choose which data is used, and not sell their information. This will be designed by professional software engineers, technological experts, and UX designers. This will be implemented by users taking a quiz about our policies and signing. This safeguard will be measured by our metrics that include 85% of users comprehending privacy through surveys. However, 95% of users need to give consent before they use the system as a way of permission. 
 
 5: References:
 [1] Carole Cadwalladr and Emma Graham-Harrison. 2018. Revealed: 50 million Facebook profiles harvested for Cambridge Analytica in major data breach. The Guardian. https://www.theguardian.com/news/2018/mar/17/cambridge-analytica-facebook-influence-us-election
 [2] State of California. 2018. California Consumer Privacy Act (CCPA).[ https://oag.ca.gov/privacy/ccpa](https://oag.ca.gov/privacy/ccpa)
-
-
 
 ## 1.C.3
 
