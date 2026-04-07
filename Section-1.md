@@ -183,48 +183,168 @@ All third-party vendors must meet strict privacy and transparency standards befo
 Research shows that transparency mechanisms such as SBOMs significantly improve software security and accountability [3].
 
 ## 1.C.2
-************0: Company Summary: ************
-WhosHome is a system that enables people to share living spaces and locations for specific purposes. Data collection is limited because people need privacy to live comfortably. The system allows users to view others' locations related to household improvements and property ownership. Key stakeholders include roommates, families, businesses, and people who share a space and need a safe system. The system collects the necessary data, including the house location, the status of each person in the house, or another location, and tracks the people who are part of the system. In addition, the data is stored in an encrypted cloud, as it is personal information. The computation occurs on the device, and the ethical focus is on privacy.
-`************1:ONE Objective and Key Result:************`
-OKR: Maria M. - Data is distributed with consent, and the company must inform users about which data is shared and which data remains private. Companies may not sell or misuse users’ personal data.
-
-Main stakeholders include roommates, families, businesses, and users who share a space. WhosHome ensures that the system works appropriately, correctly, and follows privacy laws. Demographics include young adults to adults, between the ages of 19 and up. Income includes middle-class users and low-income families that qualify to a certain extent. Stakeholders are affected because some people may not understand our system enough, which can cause people to feel unsafe about sharing their location. The company is also affected because it must protect data at all times. Government regulators include privacy laws that protect user information. The company must be responsible and patient, ensuring that questions are answered. The relationships between stakeholders include users depending on the company for safety and privacy, while the company follows government regulations. 
-**********2: Metric(s) with Experimentation.**********
-Metric 1: 85% of users who say “Yes” and are part of WhosHome will understand the privacy concerns. 
-Measured: Survey, questions, and yes or no responses!
-
-Experiment 1: To test this, I will ask every customer who uses our app to take a survey for a free month. 
-
-Participants: 100 users, roommates, young adults, and appropriate-age families. 
-
-Sample Survey Questions: 
--Do you trust that your information will be private and not shared with other users who are part of this company? 
--Do you feel informed? What questions do you have about our company? 
--Do you think that your roommates or the people around you will use this device for safety purposes?
--We want 85% to answer positively with a “Yes!”
-
-Metric 2: 95% of users who correctly give informed consent will have to read and understand the laws. 
-Experiment 2: To test this, I will ask every customer to take a quiz or survey on information that involves permission.
-Participants: 30 users who will read the quiz, surveys carefully, and understand the information!
--Success will be defined as 95% or higher; meanwhile, incidents should be as close to 0% as possible.
-************3: Ethical Impact(s)/Issue(s). ************
-After reflecting on my group's company, I noticed that people are afraid of their information being used by others without their consent, misused for personal benefit, or in ways that violate their privacy. A real-world issue related to this was the Cambridge Analytica scandal [1], which was inappropriate as Facebook users' personal data was taken without consent. For example, personal information was unlawfully taken without consent. The unauthorized data was used to inform them about politics and influence their decisions based on emotions. Therefore, this relates to WhosHome as users may believe that their information will be stolen or used inappropriately without their consent. For example, if a user shared their information with us and we mistakenly used it without their consent, that would be unethical and damaging to trust. This leads to them feeling unsafe because they may have agreed to it accidentally. Another important protection is the California Consumer Privacy Act [2], as it protects users’ data in a strong manner to prevent illegal issues. 
-
-
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-a34191a0-7fff-1d3c-e7fe-4af0a2bd82c7"><div dir="ltr" style="margin-left:0pt;" align="left">
+<h1 data-section-id="10avgtp" data-start="130" data-end="147">Company Summary</h1>
+<p data-start="149" data-end="437"><strong data-start="149" data-end="161">WhosHome</strong> is a system that enables people to share living spaces and locations for specific purposes. Data collection is limited because people need privacy to live comfortably. The system allows users to view others' locations related to household improvements and property ownership.</p>
+<p data-start="439" data-end="721">Key stakeholders include roommates, families, businesses, and people who share a space and need a safe system. The system collects necessary data, including house location, the status of each person in the house or another location, and tracks the people who are part of the system.</p>
+<p data-start="723" data-end="879">In addition, the data is stored in an encrypted cloud, as it is personal information. Computation occurs on the device, and the ethical focus is on privacy.</p>
+<hr data-start="881" data-end="884">
+<h1 data-section-id="ylcn04" data-start="886" data-end="921">1. Objective and Key Result (OKR)</h1>
+<p data-start="923" data-end="1125"><strong data-start="923" data-end="941">OKR (Maria M.)</strong><br data-start="941" data-end="944">
+Data is distributed with consent, and the company must inform users about which data is shared and which data remains private. Companies may not sell or misuse users’ personal data.</p>
+<h3 data-section-id="1pwru79" data-start="1127" data-end="1143">Stakeholders</h3>
+<ul data-start="1144" data-end="1213">
+<li data-section-id="4k7aih" data-start="1144" data-end="1157">
+Roommates
+</li>
+<li data-section-id="sfmtzs" data-start="1158" data-end="1170">
+Families
+</li>
+<li data-section-id="8evzi0" data-start="1171" data-end="1185">
+Businesses
+</li>
+<li data-section-id="1fj1bsi" data-start="1186" data-end="1213">
+Users who share a space
+</li>
+</ul>
+<p data-start="1215" data-end="1425">WhosHome ensures the system works appropriately, correctly, and follows privacy laws. Target demographics include young adults to adults (19+), including middle-class users and low-income families that qualify.</p>
+<h3 data-section-id="wujwus" data-start="1427" data-end="1449">Stakeholder Impact</h3>
+<p data-start="1450" data-end="1625">Some users may not understand the system well, which could cause feelings of insecurity about sharing location data. The company must also ensure data protection at all times.</p>
+<p data-start="1627" data-end="1783">Government regulators enforce privacy laws that protect user information. The company must remain responsible, transparent, and responsive to user concerns.</p>
+<p data-start="1785" data-end="1895">Users depend on the company for safety and privacy, while the company must comply with government regulations.</p>
+<hr data-start="1897" data-end="1900">
+<h1 data-section-id="1vy03ei" data-start="1902" data-end="1934">2. Metrics and Experimentation</h1>
+<h2 data-section-id="1s0ar2o" data-start="1936" data-end="1947">Metric 1</h2>
+<p data-start="1948" data-end="2117"><strong data-start="1948" data-end="1957">Goal:</strong> 85% of users who say “Yes” and are part of WhosHome will understand privacy concerns.<br data-start="2043" data-end="2046">
+<strong data-start="2046" data-end="2062">Measurement:</strong> Surveys with yes/no responses and follow-up questions.</p>
+<h3 data-section-id="18a9i0m" data-start="2119" data-end="2135">Experiment 1</h3>
+<ul data-start="2136" data-end="2264">
+<li data-section-id="13viz2q" data-start="2136" data-end="2198">
+Ask users to complete a survey in exchange for a free month.
+</li>
+<li data-section-id="pyxyu4" data-start="2199" data-end="2264">
+<strong data-start="2201" data-end="2218">Participants:</strong> 100 users (roommates, young adults, families)
+</li>
+</ul>
+<h4 data-start="2266" data-end="2287">Sample Questions</h4>
+<ul data-start="2288" data-end="2532">
+<li data-section-id="1a87qbo" data-start="2288" data-end="2380">
+Do you trust that your information will remain private and not be shared with other users?
+</li>
+<li data-section-id="1nfmavx" data-start="2381" data-end="2450">
+Do you feel informed? What questions do you have about our company?
+</li>
+<li data-section-id="t8qqa4" data-start="2451" data-end="2532">
+Do you think your roommates or others will use this device for safety purposes?
+</li>
+</ul>
+<p data-start="2534" data-end="2586"><strong data-start="2534" data-end="2556">Success condition:</strong> 85% positive “Yes” responses.</p>
+<hr data-start="2588" data-end="2591">
+<h2 data-section-id="1s0ar2r" data-start="2593" data-end="2604">Metric 2</h2>
+<p data-start="2605" data-end="2698"><strong data-start="2605" data-end="2614">Goal:</strong> 95% of users will correctly give informed consent after understanding the policies.</p>
+<h3 data-section-id="18a9i0l" data-start="2700" data-end="2716">Experiment 2</h3>
+<ul data-start="2717" data-end="2856">
+<li data-section-id="1bqfdi2" data-start="2717" data-end="2778">
+Users complete a quiz/survey about permissions and consent.
+</li>
+<li data-section-id="1swc1u9" data-start="2780" data-end="2856">
+<strong data-start="2782" data-end="2799">Participants:</strong> 30 users who carefully read and understand the material.
+</li>
+</ul>
+<p data-start="2858" data-end="2987"><strong data-start="2858" data-end="2880">Success condition:</strong> 95% or higher correct understanding.<br data-start="2917" data-end="2920">
+<strong data-start="2920" data-end="2939">Failure target:</strong> incidents should be as close to 0% as possible.</p>
+<hr data-start="2989" data-end="2992">
+<h1 data-section-id="gsbu6t" data-start="2994" data-end="3025">3. Ethical Impacts and Issues</h1>
+<p data-start="3027" data-end="3159">After reflecting on our company, we identified concerns about users fearing misuse of their personal information or lack of consent.</p>
+<p data-start="3161" data-end="3326">A real-world example is the <strong data-start="3189" data-end="3220">Cambridge Analytica scandal</strong>, where Facebook user data was collected without proper consent and used to influence political decisions.</p>
+<p data-start="3328" data-end="3505">This relates to WhosHome because users may fear that their location data could be misused. If data is shared or used without consent, it becomes unethical and breaks user trust.</p>
+<p data-start="3507" data-end="3643">Another important regulation is the <strong data-start="3543" data-end="3585">California Consumer Privacy Act (CCPA)</strong>, which protects user data and strengthens privacy rights.</p>
+<hr data-start="3645" data-end="3648">
+<h2 data-section-id="119h4qh" data-start="3650" data-end="3679">Stakeholder Analysis Table</h2>
+<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
 Stakeholder | Financial | Privacy | Conflicting Interest | Violation of Rights
 -- | -- | -- | -- | --
-Users | low | high | mid | high
-Company | high | low | mid | low
-Government | low | low | mid | low
+Users | Low | High | Medium | High
+Company | High | Low | Medium | Low
+Government | Low | Low | Medium | Low
 
-</div><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Times,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Users:</span></p><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Times,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">This part of the table explains important information, including how financial risk is low because users will not lose money, privacy is high because their data may be exposed, conflicting interest is mid because they are protected safely, and it allows the company to take action, violation of rights is high because they can be put at risk for exposure.&nbsp;&nbsp;</span></p><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Times,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Company:&nbsp;</span></p><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Times,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">This part of the table explains the company, which includes how financial risk is high because the company can lose money, privacy risk is low because the company will not be exposed, conflicting interest is mid because it is protected, and violation of rights is low as it cannot be publicly shared.&nbsp;</span></p><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Times,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Government:</span></p><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Times,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">This part of the table explains the government, which includes financial risk, is low because the government is powerful, privacy risk is low because it cannot be exposed, conflicting interest is mid because it is protected, and violation of rights is low because it is a serious issue to expose information. </span></p></b><br class="Apple-interchange-newline">
-4: Ethical Safeguards:
-This company will implement safe, secure benefits that help users feel confident as they choose which data is used, and not sell their information. This will be designed by professional software engineers, technological experts, and UX designers. This will be implemented by users taking a quiz about our policies and signing. This safeguard will be measured by our metrics that include 85% of users comprehending privacy through surveys. However, 95% of users need to give consent before they use the system as a way of permission. 
+</div></div>
+<hr data-start="4093" data-end="4096">
+<h3 data-section-id="78nrhg" data-start="4098" data-end="4107">Users</h3>
+<ul data-start="4108" data-end="4340">
+<li data-section-id="c0ced0" data-start="4108" data-end="4155">
+Financial risk: Low (users do not lose money)
+</li>
+<li data-section-id="uzojko" data-start="4156" data-end="4197">
+Privacy risk: High (data exposure risk)
+</li>
+<li data-section-id="qpa8hc" data-start="4198" data-end="4282">
+Conflicting interest: Medium (system aims to protect them but may create concerns)
+</li>
+<li data-section-id="1e3ncv" data-start="4283" data-end="4340">
+Violation of rights: High if data is exposed or misused
+</li>
+</ul>
+<h3 data-section-id="1ob2sip" data-start="4342" data-end="4353">Company</h3>
+<ul data-start="4354" data-end="4483">
+<li data-section-id="14ibpih" data-start="4354" data-end="4405">
+Financial risk: High (loss of trust or penalties)
+</li>
+<li data-section-id="13390sj" data-start="4406" data-end="4425">
+Privacy risk: Low
+</li>
+<li data-section-id="5zfdfj" data-start="4426" data-end="4456">
+Conflicting interest: Medium
+</li>
+<li data-section-id="z3kqn1" data-start="4457" data-end="4483">
+Violation of rights: Low
+</li>
+</ul>
+<h3 data-section-id="5m3wmr" data-start="4485" data-end="4499">Government</h3>
+<ul data-start="4500" data-end="4599">
+<li data-section-id="1m309ws" data-start="4500" data-end="4521">
+Financial risk: Low
+</li>
+<li data-section-id="13390sj" data-start="4522" data-end="4541">
+Privacy risk: Low
+</li>
+<li data-section-id="5zfdfj" data-start="4542" data-end="4572">
+Conflicting interest: Medium
+</li>
+<li data-section-id="z3kqn1" data-start="4573" data-end="4599">
+Violation of rights: Low
+</li>
+</ul>
+<hr data-start="4601" data-end="4604">
+<h1 data-section-id="17q9asl" data-start="4606" data-end="4629">4. Ethical Safeguards</h1>
+<p data-start="4631" data-end="4755">The company will implement systems that allow users to control what data is shared and ensure their information is not sold.</p>
+<p data-start="4757" data-end="4846">This system will be designed by software engineers, technology experts, and UX designers.</p>
+<p data-start="4848" data-end="4872">Implementation includes:</p>
+<ul data-start="4873" data-end="4946">
+<li data-section-id="11sytuv" data-start="4873" data-end="4910">
+User consent quizzes about policies
+</li>
+<li data-section-id="9syg6b" data-start="4911" data-end="4946">
+Digital agreement/signing process
+</li>
+</ul>
+<p data-start="4948" data-end="4960">Measurement:</p>
+<ul data-start="4961" data-end="5066">
+<li data-section-id="jasu8k" data-start="4961" data-end="5019">
+85% user comprehension of privacy policies (via surveys)
+</li>
+<li data-section-id="kro1hy" data-start="5020" data-end="5066">
+95% valid informed consent before system use
+</li>
+</ul>
+<hr data-start="5068" data-end="5071">
+<h1 data-section-id="rzs4lh" data-start="5073" data-end="5088">5. References</h1>
+<p data-start="5090" data-end="5343">[1] Carole Cadwalladr and Emma Graham-Harrison (2018).<br data-start="5144" data-end="5147">
+<em data-start="5147" data-end="5243">Revealed: 50 million Facebook profiles harvested for Cambridge Analytica in major data breach.</em><br data-start="5243" data-end="5246">
+<a data-start="5246" data-end="5341" rel="noopener" target="_new" class="decorated-link" href="https://www.theguardian.com/news/2018/mar/17/cambridge-analytica-facebook-influence-us-election">https://www.theguardian.com/news/2018/mar/17/cambridge-analytica-facebook-influence-us-election<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><use href="/cdn/assets/sprites-core-dd80ba6x.svg#304883" fill="currentColor"></use></svg></span></a></p>
+<p data-start="5345" data-end="5456">[2] State of California (2018).<br data-start="5376" data-end="5379">
+<em data-start="5379" data-end="5420">California Consumer Privacy Act (CCPA).</em><br data-start="5420" data-end="5423">
+<a data-start="5423" data-end="5454" rel="noopener" target="_new" class="decorated-link" href="https://oag.ca.gov/privacy/ccpa">https://oag.ca.gov/privacy/ccpa</a></p>
 
-5: References:
-[1] Carole Cadwalladr and Emma Graham-Harrison. 2018. Revealed: 50 million Facebook profiles harvested for Cambridge Analytica in major data breach. The Guardian. https://www.theguardian.com/news/2018/mar/17/cambridge-analytica-facebook-influence-us-election
-[2] State of California. 2018. California Consumer Privacy Act (CCPA).[ https://oag.ca.gov/privacy/ccpa](https://oag.ca.gov/privacy/ccpa)
 
 ## 1.C.3
 
