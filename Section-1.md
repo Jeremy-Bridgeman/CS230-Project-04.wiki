@@ -25,16 +25,16 @@ We recognized a critical gap in the market: while people living together have a 
 
 At WhosHome, our mission is anchored by three distinct ethical pillars:
 
-#### 🟢 Outward Ethics
+#### Outward Ethics
 * **Accessibility:** Technology should be usable by everyone, regardless of technical ability.
 * **Sustainability:** Products must be recyclable and designed for longevity.
 * **Maintainability:** We combat planned obsolescence by ensuring our tools are easy to repair and update.
 
-#### 🔵 Inward Ethics
+#### Inward Ethics
 * **Employee Influence:** We foster an environment where employees have a genuine voice in the company’s trajectory.
 * **Decentralization:** Decision-making is distributed, ensuring multiple perspectives guide our milestones.
 
-#### 🔒 Data Ethics
+#### Data Ethics
 * **Encrypted Location:** All location data is encrypted at rest and in transit.
 * **Voluntary Consent:** We operate solely on a model of voluntary data surrender and explicit user consent.
 * **Transparency:** We maintain total clarity regarding what is shared versus what remains private.
