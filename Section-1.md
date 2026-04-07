@@ -261,11 +261,14 @@ Users complete a quiz/survey about permissions and consent.
 <hr data-start="3645" data-end="3648">
 <h2 data-section-id="119h4qh" data-start="3650" data-end="3679">Stakeholder Analysis Table</h2>
 <div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-0e935152-7fff-b911-657d-2296f91150c3"><div dir="ltr" style="margin-left:0pt;" align="left">
 Stakeholder | Financial | Privacy | Conflicting Interest | Violation of Rights
 -- | -- | -- | -- | --
-Users | Low | High | Medium | High
-Company | High | Low | Medium | Low
-Government | Low | Low | Medium | Low
+Users | low | high | mid | high
+Company | high | low | mid | low
+Government | low | low | mid | low
+
+</div></b>
 
 </div></div>
 <hr data-start="4093" data-end="4096">
