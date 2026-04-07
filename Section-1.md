@@ -183,10 +183,6 @@ All third-party vendors must meet strict privacy and transparency standards befo
 Research shows that transparency mechanisms such as SBOMs significantly improve software security and accountability [3].
 
 ## 1.C.2
-# 0: Company Summary
-WhosHome is a system that enables people to share living spaces and locations for specific purposes. Data collection is limited because people need privacy to live comfortably. The system allows users to view others' locations related to household improvements and property ownership. Key stakeholders include roommates, families, businesses, and people who share a space and need a safe system. The system collects the necessary data, including the house location, the status of each person in the house, or another location, and tracks the people who are part of the system. In addition, the data is stored in an encrypted cloud, as it is personal information. The computation occurs on the device, and the ethical focus is on privacy.
-
----
 
 # 1: ONE Objective and Key Result
 
