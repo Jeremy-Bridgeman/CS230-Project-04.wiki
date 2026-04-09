@@ -184,8 +184,6 @@ Research shows that transparency mechanisms such as SBOMs significantly improve 
 
 ## 1.C.2
 
-# 1: ONE Objective and Key Result
-
 **OKR: Maria M.** - Data is distributed with consent, and the company must inform users about which data is shared and which data remains private. Companies may not sell or misuse users’ personal data.
 
 Main stakeholders include roommates, families, businesses, and users who share a space. WhosHome ensures that the system works appropriately, correctly, and follows privacy laws. Demographics include young adults to adults, between the ages of 19 and up. Income includes middle-class users and low-income families that qualify to a certain extent. Stakeholders are affected because some people may not understand our system enough, which can cause people to feel unsafe about sharing their location. The company is also affected because it must protect data at all times. Government regulators include privacy laws that protect user information. The company must be responsible and patient, ensuring that questions are answered. The relationships between stakeholders include users depending on the company for safety and privacy, while the company follows government regulations.
