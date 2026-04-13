@@ -279,4 +279,74 @@ https://oag.ca.gov/privacy/ccpa
 
 ## 1.C.3
 
+### Objective
+Improve the efficiency and ethical quality of WhosHome’s shared-home coordination system.
+
+### Key Result
+Reduce unnecessary energy use, excessive location-data storage, and redundant system updates through a lower-power modular display and a privacy-preserving bucketed location pipeline.
+
+This OKR mainly affects residents, the company, and regulators. Residents want useful coordination without feeling watched. The company wants a product that is efficient and trustworthy. The likely customer base is roommates, couples, and small families that value convenience, organization, and privacy-conscious technology. It should also be designed for a broad range of races and genders, since expectations around privacy and safety differ across communities.
+
+---
+
+## 2: Metrics with Experimentation
+WhosHome would use three metrics: energy efficiency, data minimization, and usefulness.
+
+### Metric 1: Average device energy consumption
+**Experiment:** Test a baseline display against a lower-power version over two weeks in simulated household conditions. Measure average daily power use. Success means the improved version uses less energy while still giving clear status updates.
+
+### Metric 2: Amount of location data stored per user
+**Experiment:** Compare a raw-location storage model against a bucketed-state model over one month. Record how much data each version stores per user. Success means the bucketed model stores much less data while keeping the coordination function intact.
+
+### Metric 3: User satisfaction with clarity and usefulness
+**Experiment:** Run a usability study with roommates, couples, and small families. After using the system, participants would answer:
+
+- “On a scale of 1–10, how clear was the home-status information?”
+- “On a scale of 1–10, how comfortable were you with the privacy level of the system?”
+- “Would you use this product in your own household? Yes or No.”
+
+Success means strong clarity and comfort scores without hurting usability.
+
+## 3: Ethical Impact(s) / Issue(s)
+
+The main ethical issue in this OKR is that a tool meant for coordination could still become a form of surveillance inside the home. Even if WhosHome uses bucketed states instead of exact tracking, it still turns private household behavior into information other people can interpret. That matters because shared homes often involve uneven power dynamics.
+
+A relevant real-world case is the FTC’s action against Rite Aid. The FTC stated that “Rite Aid’s use of facial recognition technology in hundreds of retail stores was flawed from the start, leaving consumers vulnerable to false positive matches and resulting harms” [1]. The same lesson applies here.
+
+One scenario is a roommate using the display to pressure or judge another resident. Another is a breach or misuse of stored home-status data, which could expose patterns about when people are home or away. A third is a conflict of interest between users, who want minimal data collection, and the company, which may want more data for analytics or optimization.
+
+### Expected Ethical Impact Risk Table
+
+| Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest | Violation of Rights |
+|---|---|---|---|---|
+| Residents / Customers | low | high | high | high |
+| WhosHome Company | high | low | mid | mid |
+| Household Visitors / Guests | low | mid | low | mid |
+| Cloud / Infrastructure Providers | low | low | low | low |
+| Government / Regulators | low | low | mid | low |
+
+### Analysis of Ethical Impact Risk
+
+**Residents / Customers:** Financial risk is low, but privacy risk is high because the system deals with presence and absence inside the home. Conflicting-interest risk is high because one resident may want more visibility while another wants more privacy. Violation-of-rights risk is high because people could lose autonomy in their own living space.
+
+**WhosHome Company:** Financial risk is high because trust failures could lead to reputational damage, customer loss, or legal consequences. Privacy risk is low for the company itself, but conflicting-interest and rights risks are medium because careless design could push the product toward invasive monitoring.
+
+**Household Visitors / Guests:** Financial risk is low. Privacy and violation-of-rights risks are medium because they may be affected by the system without fully understanding or consenting to it.
+
+**Cloud / Infrastructure Providers:** All risks are low because they mainly support the infrastructure rather than directly experiencing the social effects of the system.
+
+**Government / Regulators:** Financial and privacy risks are low, but conflicting-interest risk is medium because regulators must balance innovation with consumer protection.
+
+## 4: Ethical Safeguards
+
+The first safeguard is data minimization. WhosHome should reveal only the minimum information needed for coordination. Instead of exact location histories or detailed logs, it should use bucketed states like home, away, or unavailable.
+
+The second safeguard is clear transparency and consent. Residents should be told what data is collected, what is not collected, and how long data is kept. The setup flow should let household members review visibility settings and agree on what is shared.
+
+The third safeguard is strict retention, deletion, and access control. WhosHome should keep synchronized data only for a short period, encrypt stored data, and limit internal access to authorized employees with documented reasons.
+
+The fourth safeguard is interdisciplinary design review. These safeguards should be shaped not just by engineers, but also by privacy experts, UX and accessibility designers, legal or policy advisors, and likely users such as roommates, couples, and small families.
+
+These safeguards can be measured through user surveys, storage audits, and access-log reviews. The ACM Code of Ethics supports this approach by saying computing professionals should “be honest and trustworthy,” “respect privacy,” and “design and implement systems that are robustly and usably secure” [2].
+
 ## 1.C.4
