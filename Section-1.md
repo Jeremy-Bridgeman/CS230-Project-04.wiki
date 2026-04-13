@@ -311,7 +311,7 @@ Success means strong clarity and comfort scores without hurting usability.
 
 The main ethical issue in this OKR is that a tool meant for coordination could still become a form of surveillance inside the home. Even if WhosHome uses bucketed states instead of exact tracking, it still turns private household behavior into information other people can interpret. That matters because shared homes often involve uneven power dynamics.
 
-A relevant real-world case is the FTC’s action against Rite Aid. The FTC stated that “Rite Aid’s use of facial recognition technology in hundreds of retail stores was flawed from the start, leaving consumers vulnerable to false positive matches and resulting harms” [1]. The same lesson applies here.
+A relevant real-world case is the FTC’s action against Rite Aid. The FTC stated that “Rite Aid’s use of facial recognition technology in hundreds of retail stores was flawed from the start, leaving consumers vulnerable to false positive matches and resulting harms” [6]. The same lesson applies here.
 
 One scenario is a roommate using the display to pressure or judge another resident. Another is a breach or misuse of stored home-status data, which could expose patterns about when people are home or away. A third is a conflict of interest between users, who want minimal data collection, and the company, which may want more data for analytics or optimization.
 
@@ -347,6 +347,6 @@ The third safeguard is strict retention, deletion, and access control. WhosHome 
 
 The fourth safeguard is interdisciplinary design review. These safeguards should be shaped not just by engineers, but also by privacy experts, UX and accessibility designers, legal or policy advisors, and likely users such as roommates, couples, and small families.
 
-These safeguards can be measured through user surveys, storage audits, and access-log reviews. The ACM Code of Ethics supports this approach by saying computing professionals should “be honest and trustworthy,” “respect privacy,” and “design and implement systems that are robustly and usably secure” [2].
+These safeguards can be measured through user surveys, storage audits, and access-log reviews. The ACM Code of Ethics supports this approach by saying computing professionals should “be honest and trustworthy,” “respect privacy,” and “design and implement systems that are robustly and usably secure” [6].
 
 ## 1.C.4
