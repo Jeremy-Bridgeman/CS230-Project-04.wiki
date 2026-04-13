@@ -9,3 +9,7 @@ You must have a minimum of 5 references. They should be formatted using the ACM 
 [2] *Consolidated Consumer Class Action Complaint*, In re Equifax Inc. Customer Data Security Breach Litigation, MDL No. 2800 (N.D. Ga. 2017).  
 
 [3] National Telecommunications and Information Administration (NTIA). (2021). *Software Bill of Materials (SBOM) Guide.*
+
+[5] Federal Trade Commission. 2023. *FTC bans Rite Aid from using AI facial recognition after finding that the retailer deployed the technology without reasonable safeguards.* Federal Trade Commission, December 19, 2023. Retrieved April 8, 2026 from <https://www.ftc.gov/news-events/news/press-releases/2023/12/ftc-bans-rite-aid-using-ai-facial-recognition-after-finding-retailer-deployed-technology>
+
+[6] Association for Computing Machinery. 2018. *ACM Code of Ethics and Professional Conduct.* Association for Computing Machinery. Retrieved April 8, 2026 from <https://www.acm.org/code-of-ethics>
