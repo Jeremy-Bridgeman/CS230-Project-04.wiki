@@ -262,20 +262,6 @@ This safeguard will be measured by our metrics that include 85% of users compreh
 
 ---
 
-# 5: References
-
-[1] Alberts, C.J. & Dorofee, A.J. & Creel, R. & Ellison, Robert & Woody, Carol. (2011). A Systemic Approach for Assessing Software Supply-Chain Risk. 1 - 8. 10.1109/HICSS.2011.36. 
-
-[2] Consolidated Consumer Class Action Complaint, In re Equifax Inc. Customer Data Security Breach Litigation, MDL No. 2800 (N.D. Ga. 2017).
-
-[3] National Telecommunications and Information Administration (NTIA). Software Bill of Materials (SBOM) Guide, 2021.
-
-[4] Carole Cadwalladr and Emma Graham-Harrison. 2018. *Revealed: 50 million Facebook profiles harvested for Cambridge Analytica in major data breach.* The Guardian.  
-https://www.theguardian.com/news/2018/mar/17/cambridge-analytica-facebook-influence-us-election  
-
-[5] State of California. 2018. *California Consumer Privacy Act (CCPA).*  
-https://oag.ca.gov/privacy/ccpa
-
 
 ## 1.C.3
 
