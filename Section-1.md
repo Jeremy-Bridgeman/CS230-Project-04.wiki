@@ -101,7 +101,7 @@ A study of 300 users across target demographics will be conducted every six mont
 
 A key ethical issue related to this OKR is the potential failure of audits or SBOM processes to detect hidden data collection, especially within third-party software components. Even with strong intentions, supply chain vulnerabilities can introduce unethical data practices.
 
-This concern is supported by real-world cases involving software supply chain attacks and hidden data collection. As noted in discussions of software transparency, incomplete knowledge of dependencies can lead to unintended privacy violations [1]. A relevant example of unintended data exposure is the Equifax data breach, where a failure to properly manage and update a third-party software component resulted in the exposure of sensitive personal information of millions of users, demonstrating the risks associated with insufficient software supply chain transparency [2].
+This concern is supported by real-world cases involving software supply chain attacks and hidden data collection. As noted in discussions of software transparency, incomplete knowledge of dependencies can lead to unintended privacy violations [4]. A relevant example of unintended data exposure is the Equifax data breach, where a failure to properly manage and update a third-party software component resulted in the exposure of sensitive personal information of millions of users, demonstrating the risks associated with insufficient software supply chain transparency [2].
 
 ### Scenario
 
@@ -229,7 +229,7 @@ After reflecting on my group's company, I noticed that people are afraid of thei
 
 Therefore, this relates to WhosHome as users may believe that their information will be stolen or used inappropriately without their consent. For example, if a user shared their information with us and we mistakenly used it without their consent, that would be unethical and damaging to trust. This leads to them feeling unsafe because they may have agreed to it accidentally.
 
-Another important protection is the California Consumer Privacy Act [2], as it protects users’ data in a strong manner to prevent illegal issues.
+Another important protection is the California Consumer Privacy Act [5], as it protects users’ data in a strong manner to prevent illegal issues.
 
 ---
 
@@ -264,10 +264,16 @@ This safeguard will be measured by our metrics that include 85% of users compreh
 
 # 5: References
 
-[1] Carole Cadwalladr and Emma Graham-Harrison. 2018. *Revealed: 50 million Facebook profiles harvested for Cambridge Analytica in major data breach.* The Guardian.  
+[1] Alberts, C.J. & Dorofee, A.J. & Creel, R. & Ellison, Robert & Woody, Carol. (2011). A Systemic Approach for Assessing Software Supply-Chain Risk. 1 - 8. 10.1109/HICSS.2011.36. 
+
+[2] Consolidated Consumer Class Action Complaint, In re Equifax Inc. Customer Data Security Breach Litigation, MDL No. 2800 (N.D. Ga. 2017).
+
+[3] National Telecommunications and Information Administration (NTIA). Software Bill of Materials (SBOM) Guide, 2021.
+
+[4] Carole Cadwalladr and Emma Graham-Harrison. 2018. *Revealed: 50 million Facebook profiles harvested for Cambridge Analytica in major data breach.* The Guardian.  
 https://www.theguardian.com/news/2018/mar/17/cambridge-analytica-facebook-influence-us-election  
 
-[2] State of California. 2018. *California Consumer Privacy Act (CCPA).*  
+[5] State of California. 2018. *California Consumer Privacy Act (CCPA).*  
 https://oag.ca.gov/privacy/ccpa
 
 
