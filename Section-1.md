@@ -446,3 +446,24 @@ The fifth safeguard is lifecycle accountability. WhosHome should track and repor
 These safeguards can be measured through audits, participation data, and customer feedback. The ACM Code of Ethics supports this approach by emphasizing honesty, avoiding harm, and contributing to society and human well-being [8].
 
 ---
+
+# 5: References
+
+[1] Alberts, C.J. & Dorofee, A.J. & Creel, R. & Ellison, Robert & Woody, Carol. (2011). A Systemic Approach for Assessing Software Supply-Chain Risk. 1 - 8. 10.1109/HICSS.2011.36. 
+
+[2] Consolidated Consumer Class Action Complaint, In re Equifax Inc. Customer Data Security Breach Litigation, MDL No. 2800 (N.D. Ga. 2017).
+
+[3] National Telecommunications and Information Administration (NTIA). Software Bill of Materials (SBOM) Guide, 2021.
+
+[4] Carole Cadwalladr and Emma Graham-Harrison. 2018. *Revealed: 50 million Facebook profiles harvested for Cambridge Analytica in major data breach.* The Guardian.  
+https://www.theguardian.com/news/2018/mar/17/cambridge-analytica-facebook-influence-us-election  
+
+[5] State of California. 2018. *California Consumer Privacy Act (CCPA).*  
+https://oag.ca.gov/privacy/ccpa
+
+[6]
+
+[7] V. Forti, C. P. Baldé, R. Kuehr, and G. Bel. 2020. *The Global E-waste Monitor 2020*. United Nations University, International Telecommunication Union, and International Solid Waste Association. Retrieved from https://www.itu.int/en/itu-d/environment/documents/toolbox/gem_2020_def.pdf  
+
+[8] Association for Computing Machinery (ACM). 2018. *ACM Code of Ethics and Professional Conduct*. Retrieved from https://www.acm.org/binaries/content/assets/about/acm-code-of-ethics-and-professional-conduct.pdf 
+
