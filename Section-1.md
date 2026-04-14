@@ -1,5 +1,7 @@
-1: Ethical Business Plan (minimum 1500 words FOR section C + words for section A&B)
-Business plans do not typically address potential ethical issues for the company. You are going to create an "Ethical Business Plan" which does address ethical issues (see section 1.C). (you must keep these section/sub-section names exactly to facilitate peer reviewing).
+Jeremy Bridgeman
+Jordan Walker
+Maria Martinez
+Edvin Pandzic
 
 # WhosHome: Project Overview & Vision
 
