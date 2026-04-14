@@ -449,7 +449,7 @@ https://oag.ca.gov/privacy/ccpa
 
 [6]
 
-[7] V. Forti, C. P. Baldé, R. Kuehr, and G. Bel. 2020. *The Global E-waste Monitor 2020*. United Nations University, International Telecommunication Union, and International Solid Waste Association. Retrieved from https://www.itu.int/en/itu-d/environment/documents/toolbox/gem_2020_def.pdf  
+[7] Federal Trade Commission. 2023. *FTC bans Rite Aid from using AI facial recognition after finding that the retailer deployed the technology without reasonable safeguards.* Federal Trade Commission, December 19, 2023. Retrieved April 8, 2026 from <https://www.ftc.gov/news-events/news/press-releases/2023/12/ftc-bans-rite-aid-using-ai-facial-recognition-after-finding-retailer-deployed-technology>
 
-[8] Association for Computing Machinery (ACM). 2018. *ACM Code of Ethics and Professional Conduct*. Retrieved from https://www.acm.org/binaries/content/assets/about/acm-code-of-ethics-and-professional-conduct.pdf 
+[8] Association for Computing Machinery. 2018. *ACM Code of Ethics and Professional Conduct.* Association for Computing Machinery. Retrieved April 8, 2026 from <https://www.acm.org/code-of-ethics>
 
