@@ -52,7 +52,7 @@ As we grow, we use these three questions as our moral and operational compass:
 3. **How can our company grow without sacrificing privacy, maintainability, sustainability, or employee voice?**
 
 
-1.C. Strategy with Ethical Impacts AND Ethical Safeguards: for the next 3 to 5 years you will create a list of OKRs w/ metrics, Experiments, Ethical impacts/issues and Ethical Safeguards. You should have a minimum of 3 OKRs . The documentation for EACH OKR is 500 words minimum (total for 3 OKRs is 1500 words minimum)
+1.C.1
 
 ### Objective
 
@@ -68,7 +68,7 @@ The SBOM plays a critical role by documenting every software component used in t
 
 ---
 
-## 1.C.1: Metric(s) with Experimentation
+## 1.C.1.1: Metric(s) with Experimentation
 
 To evaluate the success of this OKR, the following metrics and experiments will be used:
 
@@ -184,7 +184,7 @@ All third-party vendors must meet strict privacy and transparency standards befo
 
 Research shows that transparency mechanisms such as SBOMs significantly improve software security and accountability [3].
 
-## 1.C.2
+## 1.C.1.2
 
 **OKR: Maria M.** - Data is distributed with consent, and the company must inform users about which data is shared and which data remains private. Companies may not sell or misuse users’ personal data.
 
@@ -265,7 +265,7 @@ This safeguard will be measured by our metrics that include 85% of users compreh
 ---
 
 
-## 1.C.3
+## 1.C.1.3
 
 ### Objective
 Improve the efficiency and ethical quality of WhosHome’s shared-home coordination system.
@@ -337,7 +337,7 @@ The fourth safeguard is interdisciplinary design review. These safeguards should
 
 These safeguards can be measured through user surveys, storage audits, and access-log reviews. The ACM Code of Ethics supports this approach by saying computing professionals should “be honest and trustworthy,” “respect privacy,” and “design and implement systems that are robustly and usably secure” [6].
 
-## 1.C.4
+## 1.C.1.4
 ## 1: Objective and Key Result
 
 ### Objective
