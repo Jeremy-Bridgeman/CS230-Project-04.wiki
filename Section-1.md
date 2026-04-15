@@ -1,6 +1,9 @@
 Jeremy Bridgeman
+
 Jordan Walker
+
 Maria Martinez
+
 Edvin Pandzic
 
 # WhosHome: Project Overview & Vision
