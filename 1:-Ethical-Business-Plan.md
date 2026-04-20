@@ -13,37 +13,41 @@ Edvin Pandzic
 
 ---
 
-## 1.B. Long-Term Vision Statement
+Here’s a clean **GitHub Wiki–ready Markdown version** (formatted, readable, and slightly tightened for documentation style):
 
-### 1.B.1 Goals
-Our primary ambition is to help people share living spaces better by providing a smart-home product that is genuinely useful without becoming invasive. We aim to leverage secure location tools to foster trust and clarity in everyday life, significantly improving household coordination while strictly minimizing unnecessary data collection. 
+---
 
-Beyond the product itself, we are committed to building an ethically responsible company that prioritizes integrity in both its outward market presence and its inward corporate culture.
+# 1.B Long-Term Vision Statement
 
-### 1.B.2 Idea Origination
-WhosHome originated from academic discussions regarding technology ethics, shaped by growing concerns over privacy, unethical data distribution, and the vulnerabilities of modern cybersecurity. 
+## 1.B.1 Goals
 
-We recognized a critical gap in the market: while people living together have a real need for coordination and awareness, most existing "optimization" solutions exploit user information or over-collect personal data. In response, we developed our core product—a **smart-home visual bucketed location display**—designed to provide housemates with the "where" without compromising the "who" or the "why."
+Our primary ambition at WhosHome is to help people share living spaces more effectively by creating a smart-home product that is genuinely useful without becoming invasive. We aim to design a system that simplifies everyday coordination—answering questions like who is home, who is away, and how shared spaces are being used—without relying on intrusive tracking or excessive data collection. By leveraging secure, privacy-conscious location tools, we seek to foster trust and clarity among housemates, families, and co-living communities.
 
-### 1.B.3 Purpose / Values / Mission
+In the long term, WhosHome aims to set a standard for ethical smart-home design. We believe it is possible to build intelligent, responsive technology without compromising user privacy, and our goal is to demonstrate that balance in practice. As we grow, we plan to expand our product ecosystem in ways that remain aligned with this philosophy—prioritizing minimal data use, clear user control, and transparent functionality—while continuously improving usability, reliability, and accessibility across a wide range of living situations.
+
+Beyond the product itself, we are committed to building a company that reflects these same values internally. WhosHome strives to operate with integrity in both its outward market presence and its inward corporate culture, ensuring that ethical considerations guide every stage of growth, from product development to organizational decision-making.
+
+---
+
+## 1.B.2 Idea Origination
+
+WhosHome originated from academic discussions centered on technology ethics, particularly concerns surrounding privacy, unethical data distribution, and the growing vulnerabilities within modern cybersecurity. Through these discussions, it became clear that many existing smart-home and “optimization” technologies rely heavily on collecting and monetizing personal data, often exceeding what is necessary to deliver their intended functionality.
+
+We identified a meaningful gap in the market: people who share living spaces have a real need for coordination and awareness, yet available solutions frequently undermine trust by over-collecting sensitive information. In response, we developed our core concept—a **smart-home visual bucketed location display**.
+
+This system is intentionally designed to communicate the “where” (e.g., home, nearby, away) without exposing deeper personal details such as precise movements, sensitive identity data, or behavioral patterns. By focusing on abstraction rather than precision, WhosHome provides a practical solution that aligns both with user needs and ethical responsibility.
+
+---
+
+## 1.B.3 Purpose / Values / Mission
+
 > **“We’re here to help people share space better using secure location tools designed for trust, clarity, and everyday life.”**
 
-At WhosHome, our mission is anchored by three distinct ethical pillars:
+At WhosHome, our mission is grounded in a commitment to ethical design across every dimension of the company. Externally, we prioritize accessibility by ensuring our technology is intuitive and usable regardless of technical background. We also emphasize sustainability through recyclable materials and long-lasting product design, while actively resisting planned obsolescence by building systems that are maintainable, repairable, and adaptable over time.
 
-#### Outward Ethics
-* **Accessibility:** Technology should be usable by everyone, regardless of technical ability.
-* **Sustainability:** Products must be recyclable and designed for longevity.
-* **Maintainability:** We combat planned obsolescence by ensuring our tools are easy to repair and update.
+Internally, we believe ethical products come from ethical organizations. We foster a culture where employees have a meaningful voice in shaping the company’s direction, encouraging open dialogue and shared ownership of ideas. Decision-making is intentionally decentralized, allowing diverse perspectives to influence key milestones and ensuring that no single viewpoint dominates the development process.
 
-#### Inward Ethics
-* **Employee Influence:** We foster an environment where employees have a genuine voice in the company’s trajectory.
-* **Decentralization:** Decision-making is distributed, ensuring multiple perspectives guide our milestones.
-
-#### Data Ethics
-* **Encrypted Location:** All location data is encrypted at rest and in transit.
-* **Voluntary Consent:** We operate solely on a model of voluntary data surrender and explicit user consent.
-* **Transparency:** We maintain total clarity regarding what is shared versus what remains private.
-* **Data Integrity:** We have a strict "No-Sell" policy; personal data is never used as a commodity.
+Our approach to data is central to everything we build. All location information is encrypted both at rest and in transit, and participation is based entirely on voluntary, informed user consent. We are committed to full transparency, clearly communicating what data is shared, how it is used, and what remains private. Most importantly, we uphold a strict **no-sell policy**—personal data is never treated as a commodity.
 
 ---
 
