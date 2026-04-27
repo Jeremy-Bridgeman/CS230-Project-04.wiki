@@ -13,10 +13,6 @@ Edvin Pandzic
 
 ---
 
-Here’s a clean **GitHub Wiki–ready Markdown version** (formatted, readable, and slightly tightened for documentation style):
-
----
-
 # 1.B Long-Term Vision Statement
 
 ## 1.B.1 Goals
