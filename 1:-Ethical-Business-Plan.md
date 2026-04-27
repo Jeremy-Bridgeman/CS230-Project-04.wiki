@@ -55,7 +55,7 @@ As we grow, we use these three questions as our moral and operational compass:
 3. **How can our company grow without sacrificing privacy, maintainability, sustainability, or employee voice?**
 
 
-1.C.1
+###1.C.1
 
 ### Objective
 
