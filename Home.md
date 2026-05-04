@@ -6,4 +6,4 @@ Welcome to the CS230-Project-04 wiki!
 
 [PDF Report](https://drive.google.com/file/d/1BJQwPkZkr-I-5HIv7PcAkXeSYcTyrJ4V/view?usp=sharing)
 
-[Link to the project website](https://borg.csueastbay.edu/~grewe/CS230/Projects/Proj_Company.html)
+[MP4 Video of Presentation](https://drive.google.com/file/d/1JvkOmCLCTqNuaZmBAr-FgGBY8kj2t0XQ/view?usp=sharing)
